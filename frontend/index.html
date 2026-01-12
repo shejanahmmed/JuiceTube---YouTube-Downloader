@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JuiceTube - YouTube Downloader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="logo">JuiceTube</h1>
+            <p class="tagline">Download Your Favorite Videos, Effortlessly</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- URL Input Section -->
+            <div class="input-section">
+                <input type="text" id="urlInput" class="url-input" placeholder="Paste YouTube URL here..."
+                    autocomplete="off">
+                <button id="fetchBtn" class="fetch-btn">
+                    <span class="btn-text">Fetch Formats</span>
+                    <span class="btn-icon">→</span>
+                </button>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div id="loadingIndicator" class="loading-indicator hidden">
+                <div class="spinner"></div>
+                <p>Fetching formats...</p>
+            </div>
+
+            <!-- Error Message -->
+            <div id="errorMessage" class="error-message hidden"></div>
+
+            <!-- Video Info -->
+            <div id="videoInfo" class="video-info hidden">
+                <img id="videoThumbnail" class="video-thumbnail" alt="Video thumbnail">
+                <h2 id="videoTitle" class="video-title"></h2>
+            </div>
+
+            <!-- Video Formats Section -->
+            <div id="videoSection" class="formats-section hidden">
+                <div class="section-header">
+                    <h3 class="section-title">Video Downloads</h3>
+                    <p class="section-subtitle">Download video with audio in various resolutions</p>
+                </div>
+                <div id="videoFormatsList" class="formats-list"></div>
+            </div>
+
+            <!-- Audio Formats Section -->
+            <div id="audioSection" class="formats-section hidden">
+                <div class="section-header">
+                    <h3 class="section-title">Audio Downloads</h3>
+                    <p class="section-subtitle">Download audio-only versions (MP3, M4A, WEBM)</p>
+                </div>
+                <div id="audioFormatsList" class="formats-list"></div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2026 JuiceTube. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
